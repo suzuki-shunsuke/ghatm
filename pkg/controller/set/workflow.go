@@ -8,7 +8,7 @@ import (
 	"github.com/spf13/afero"
 	"github.com/suzuki-shunsuke/ghatm/pkg/edit"
 	"github.com/suzuki-shunsuke/ghatm/pkg/github"
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v4"
 )
 
 type GitHub interface {
